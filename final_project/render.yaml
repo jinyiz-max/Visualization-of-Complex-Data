@@ -2,6 +2,7 @@
 services:
   - type: web
     name: sounds-off-server
+    rootDir: final_project
     runtime: docker
     plan: free
     dockerfilePath: ./server/Dockerfile
