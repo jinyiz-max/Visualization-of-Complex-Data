@@ -1,0 +1,3 @@
+*.joblib binary
+*.npz binary
+*.wav binary

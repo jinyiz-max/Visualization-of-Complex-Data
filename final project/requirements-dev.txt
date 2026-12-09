@@ -1,0 +1,6 @@
+# Only for rebuilding the model (scripts/build_model.py) and running the tests.
+-r server/requirements.txt
+-r client/requirements.txt
+pandas>=2.2
+httpx>=0.27
+pytest>=8

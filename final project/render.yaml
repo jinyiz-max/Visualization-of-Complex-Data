@@ -1,0 +1,10 @@
+# Render Blueprint: the model server as a free Docker web service.
+services:
+  - type: web
+    name: sounds-off-server
+    runtime: docker
+    plan: free
+    dockerfilePath: ./server/Dockerfile
+    dockerContext: ./server
+    healthCheckPath: /health
+    autoDeploy: true
