@@ -1,0 +1,6 @@
+# Client (Streamlit). Python 3.10 to 3.12. No audio libraries needed: the server does the audio work.
+streamlit>=1.68
+requests>=2.31
+pandas>=2.2
+numpy>=1.26
+altair>=5.3
