@@ -32,7 +32,7 @@ def default_server() -> str:
     try:
         return st.secrets["SSOFF_SERVER"]
     except Exception:
-        return os.environ.get("SSOFF_SERVER", "http://127.0.0.1:8000")
+        return os.environ.get("SSOFF_SERVER", "https://sounds-off-server-ond7.onrender.com")
 
 
 @st.cache_data(ttl=600, show_spinner=False)
